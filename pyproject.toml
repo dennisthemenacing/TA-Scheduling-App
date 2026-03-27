@@ -1,0 +1,6 @@
+[project]
+name = "ta-scheduling-app"
+version = "1.0.0"
+description = "TA Scheduling Application"
+authors = [{name = "Beckett Frey", email = "code@beckettfrey.com"}]
+requires-python = ">=3.10"
